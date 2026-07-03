@@ -1,0 +1,5 @@
+homepage: "https://thesocialtap.app"
+documentation: "https://thesocialtap.app/guides/gtm"
+versions:
+  - sha: 4866f8c89da270de545dbb5cf0a61c595b8bead2
+    changeNotes: Initial release.
